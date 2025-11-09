@@ -28,7 +28,7 @@ function getChatHistory() {
         return [];
     }
 
-    return Array.from(infoBlocks).map(block => block.innerHTML);
+    return Array.from(infoBlocks).map(block => block.textContent);
 }
 
 
